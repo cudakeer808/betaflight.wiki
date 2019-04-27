@@ -1,5 +1,6 @@
 [Pyrodrone Floss2.1](https://pyrodrone.com/collections/5-inch-frames/products/hyperlite-flossv21-5-inch-race-frame "frame") with [6" arms](https://pyrodrone.com/collections/frame-parts/products/replacement-6-inch-5mm-arm-for-flosstyle "spare")<br>[Hyperlite 2207 1922kv](https://pyrodrone.com/collections/motors/2207+hyperlite "motors")<br>[PyrodroneF4 v1](https://pyrodrone.com/collections/flight-controllers/products/hyperlite-f4-osd "flight controller")<br>[Pyro32F3 4n1](https://pyrodrone.com/collections/electronic-speed-controllers/products/pyro32-45amp-4in1-by-pyrodrone "4n1 esc")
 
+### diff all
 ```# version bf4_interp_ff_thumb_limit
 # Betaflight / PYRODRONEF4 (PYRO) 4.0.0 Apr 12 2019 / 22:35:24 (ee3aef81b) MSP API: 1.41
 
