@@ -1,4 +1,4 @@
-# version bf4_interp_ff_thumb_limit
+```# version bf4_interp_ff_thumb_limit
 # Betaflight / PYRODRONEF4 (PYRO) 4.0.0 Apr 12 2019 / 22:35:24 (ee3aef81b) MSP API: 1.41
 
 # start the command batch
@@ -254,4 +254,4 @@ rateprofile 5
 
 
 # restore original rateprofile selection
-rateprofile 0
+rateprofile 0```
