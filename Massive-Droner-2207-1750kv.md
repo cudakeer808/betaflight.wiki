@@ -1,4 +1,5 @@
-# Betaflight / CLRACINGF4 (CLR4) 4.1.0 Jul 21 2019 / 07:16:14 ([2bb6523ba](https://github.com/cudakeer808/betaflight/tree/1751_ffboost)) MSP API: 1.42
+### diff all
+```# Betaflight / CLRACINGF4 (CLR4) 4.1.0 Jul 21 2019 / 07:16:14 ([2bb6523ba](https://github.com/cudakeer808/betaflight/tree/1751_ffboost)) MSP API: 1.42
 
 # start the command batch
 batch start
