@@ -10,33 +10,6 @@ HQ 50x45x3v1s<br>
 ```# version bf4_interp_ff_thumb_limit
 # Betaflight / PYRODRONEF4 (PYRO) 4.0.0 Apr 12 2019 / 22:35:24 (ee3aef81b) MSP API: 1.41
 
-# start the command batch
-batch start
-
-# reset configuration to default settings
-defaults nosave
-
-board_name PYRODRONEF4
-manufacturer_id 
-mcu_id 002300253436511838363236
-signature 
-
-# name
-name CUDA KEER
-
-# resources
-
-# timer
-
-# dma
-
-# mixer
-
-# servo
-
-# servo mix
-
-
 # feature
 feature -AIRMODE
 feature TELEMETRY
@@ -167,10 +140,8 @@ set osd_stat_bb_no = OFF
 set osd_stat_max_esc_rpm = ON
 set osd_stat_max_fft = ON
 set scheduler_optimize_rate = ON
-set vtx_channel = 2
 set vtx_power = 3
 set vtx_low_power_disarm = ON
-set vtx_freq = 5760
 set vcd_video_system = NTSC
 
 # profile
@@ -208,7 +179,6 @@ set launch_control_gain = 45
 set ff_from_interpolated_sp = ON
 set ff_max_rate = 500
 set ff_min_spread = 18
-set ff_thumb_limit = 150
 
 # profile
 profile 1
@@ -224,27 +194,11 @@ profile 0
 # rateprofile
 rateprofile 0
 
-set roll_rc_rate = 115
-set pitch_rc_rate = 125
-set yaw_rc_rate = 135
-set roll_srate = 54
-set pitch_srate = 50
-set yaw_srate = 46
 set tpa_rate = 75
 set tpa_breakpoint = 1750
 
 # rateprofile
 rateprofile 1
-
-set roll_rc_rate = 115
-set pitch_rc_rate = 125
-set yaw_rc_rate = 135
-set roll_expo = 15
-set pitch_expo = 15
-set yaw_expo = 20
-set roll_srate = 77
-set pitch_srate = 75
-set yaw_srate = 73
 
 # rateprofile
 rateprofile 2
