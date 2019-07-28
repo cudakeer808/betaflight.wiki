@@ -1,6 +1,7 @@
 [Pyrodrone Floss2.1](https://pyrodrone.com/collections/5-inch-frames/products/hyperlite-flossv21-5-inch-race-frame "frame") with [6" arms](https://pyrodrone.com/collections/frame-parts/products/replacement-6-inch-5mm-arm-for-flosstyle "spare")<br>
 [Hyperlite 2207 1922kv](https://pyrodrone.com/collections/motors/2207+hyperlite "motors")<br>[PyrodroneF4 v1](https://pyrodrone.com/collections/flight-controllers/products/hyperlite-f4-osd-v2-with-vtx-pit-mode)<br>
 [Pyro32F3 4n1](https://pyrodrone.com/collections/electronic-speed-controllers/products/pyro32-45amp-4in1-by-pyrodrone "4n1 esc")<br>
+[HGLRC XJB TX-20 v2](https://www.hglrc.com/products/hglrc-xjb-tx20-v2-mini-5-8g-48ch-pit-25mw-100mw-200mw-350mw-switchable-vtx-raceband-for-rc-drone)<br>
 [PyroDrone 1250mah 6s packs](https://pyrodrone.com/collections/race-packs2/products/pyro-drone-graphene-1250mah-6s-22-2v-75c-by-who-cares "6s packs")<br>
 HQ 50x45x3v1s<br>
 <br>![](https://user-images.githubusercontent.com/32611783/60701202-af9b8a00-9e96-11e9-9e97-8cce0276d2b5.jpg)<br>![](https://user-images.githubusercontent.com/32611783/60701544-d4dcc800-9e97-11e9-91f5-3f3c14b97d78.jpg)
