@@ -1,20 +1,9 @@
-[Massive Droner](https://pyrodrone.com/collections/5-inch-frames/products/raging-droner-5r-frame)<br>[T-motor F60 Pro II](https://www.miniquadtestbench.com/t-motor-f60-proii-1750kv.html)<br>Heli-Nation Talon F4 v1<br>Heli-Nation Talon Gigawatt v1 35A 20x20 4n1 esc<br>TBS Unify Race v1
+[Massive Droner](https://pyrodrone.com/collections/5-inch-frames/products/raging-droner-5r-frame)<br>[T-motor F60 Pro II](https://www.miniquadtestbench.com/t-motor-f60-proii-1750kv.html)<br>Heli-Nation Talon F4 v1<br>Heli-Nation Talon Gigawatt v1 35A 20x20 4n1 esc<br>TBS Unify Race v1<br>![](https://user-images.githubusercontent.com/32611783/62011289-29c7d300-b112-11e9-9720-36a2c76803a5.jpg)<br>![](https://user-images.githubusercontent.com/32611783/62011298-50860980-b112-11e9-92a0-de2a8ac1b0ba.jpg)
 
-## diff all from [1751_ffboost](https://github.com/cudakeer808/betaflight/commits/1751_ffboost) branch
+
+# diff all from [1751_ffboost](https://github.com/cudakeer808/betaflight/commits/1751_ffboost) branch
 ```
 # Betaflight / CLRACINGF4 (CLR4) 4.1.0 Jul 21 2019 / 07:16:14 (2bb6523ba) MSP API: 1.42
-
-# start the command batch
-batch start
-
-# reset configuration to default settings
-defaults nosave
-
-board_name CLRACINGF4
-mcu_id 003c0049594b501720393357
-signature 
-
-# name: MASSIVE D
 
 # mixer
 mmix 0  1.000 -0.844  0.890 -1.000
@@ -90,7 +79,6 @@ set dyn_lpf_gyro_min_hz = 150
 set dyn_lpf_gyro_max_hz = 625
 set min_check = 1020
 set max_check = 1995
-set serialrx_provider = SBUS
 set blackbox_device = NONE
 set dshot_idle_value = 450
 set motor_pwm_protocol = DSHOT1200
@@ -99,6 +87,7 @@ set bat_capacity = 1250
 set vbat_max_cell_voltage = 422
 set vbat_min_cell_voltage = 320
 set current_meter = NONE
+# verify vbat_scale with multimeter tester for vbat_pid_gain to work well
 set vbat_scale = 112
 set beeper_frequency = 0
 set beeper_dshot_beacon_tone = 3
@@ -107,47 +96,7 @@ set small_angle = 178
 set deadband = 3
 set yaw_deadband = 3
 set transient_throttle_limit = 10
-set osd_units = IMPERIAL
-set osd_warn_arming_disable = OFF
-set osd_warn_batt_warning = OFF
-set osd_warn_visual_beeper = OFF
-set osd_warn_esc_fail = OFF
-set osd_warn_core_temp = OFF
-set osd_warn_rc_smoothing = OFF
-set osd_warn_no_gps_rescue = OFF
-set osd_warn_gps_rescue_disabled = OFF
-set osd_vbat_pos = 407
-set osd_rssi_pos = 128
-set osd_tim_2_pos = 6529
-set osd_flymode_pos = 154
-set osd_g_force_pos = 26
-set osd_throttle_pos = 2049
-set osd_vtx_channel_pos = 2072
-set osd_crosshairs_pos = 4301
-set osd_current_pos = 384
-set osd_motor_diag_pos = 288
-set osd_craft_name_pos = 6154
-set osd_debug_pos = 34
-set osd_avg_cell_voltage_pos = 6551
-set osd_flip_arrow_pos = 2446
-set osd_log_status_pos = 4461
-set osd_stat_tim_1 = ON
-set osd_stat_max_spd = OFF
-set osd_stat_endbatt = ON
-set osd_stat_battery = ON
-set osd_stat_min_rssi = OFF
-set osd_stat_max_curr = OFF
-set osd_stat_used_mah = OFF
-set osd_stat_bbox = OFF
-set osd_stat_bb_no = OFF
-set osd_stat_max_fft = ON
-set vtx_band = 3
-set vtx_channel = 2
-set vtx_power = 2
 set vtx_low_power_disarm = ON
-set vtx_freq = 5685
-set vcd_video_system = NTSC
-set name = MASSIVE D
 
 profile 0
 
@@ -176,6 +125,7 @@ set launch_angle_limit = 58
 set launch_control_gain = 50
 set ff_from_interpolated_sp = ON
 set ff_max_rate = 600
+# ff_min_spread for r-xsr with f.port
 set ff_min_spread = 18
 set ff_boost = 12
 
@@ -189,12 +139,6 @@ profile 0
 rateprofile 0
 
 # rateprofile 0
-set roll_rc_rate = 115
-set pitch_rc_rate = 125
-set yaw_rc_rate = 135
-set roll_srate = 55
-set pitch_srate = 51
-set yaw_srate = 47
 set tpa_rate = 65
 set throttle_limit_type = CLIP
 set throttle_limit_percent = 92
