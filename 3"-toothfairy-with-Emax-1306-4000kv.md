@@ -103,14 +103,9 @@ set osd_stat_max_curr = OFF
 set osd_stat_used_mah = OFF
 set osd_stat_max_fft = ON
 set debug_mode = GYRO_SCALED
-set vtx_band = 4
-set vtx_channel = 2
-set vtx_power = 3
 set vtx_low_power_disarm = ON
-set vtx_freq = 5760
 set vcd_video_system = NTSC
 set gyro_1_align_yaw = 1800
-set name = CUDA KEER
 
 profile 0
 
