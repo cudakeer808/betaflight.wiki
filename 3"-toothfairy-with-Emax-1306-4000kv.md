@@ -1,5 +1,9 @@
-[Hyperlite Toothfairy 3” race frame](https://pyrodrone.com/collections/3-inch-frames/products/hyperlite-tooth-fairy-3race-frame)<br>
-[Emax RS1306b](https://pyrodrone.com/collections/motors/products/emax-rs1306-version-2-choose-kv)<br>
+[Hyperlite Toothfairy 3” race frame](https://pyrodrone.com/collections/3-inch-frames/products/hyperlite-tooth-fairy-3race-frame)
+<br>
+[Emax RS1306b](https://pyrodrone.com/collections/motors/products/emax-rs1306-version-2-choose-kv)
+<br>
+[HGLRC F4 ZEUS 15A](https://www.hglrc.com/products/hglrc-f4-zeus-f4-flight-controller-integrated-with-osd-bec-pdb-aio-15a-blheli_s-4-in-1-esc-for-rc-racing-drone)
+<br>
 [HGLRC XJB TX-20 v2](https://www.hglrc.com/products/hglrc-xjb-tx20-v2-mini-5-8g-48ch-pit-25mw-100mw-200mw-350mw-switchable-vtx-raceband-for-rc-drone)<br>
 <br>
 <br>
@@ -10,60 +14,15 @@
 ![](https://user-images.githubusercontent.com/32611783/82410559-d9f12a00-9a0b-11ea-9a02-68220455ee35.JPG)
 <br>
 <br>
-###diff all
+### diff all
 ```
 # Betaflight / STM32F405 (S405) 4.2.0 May 13 2020 / 14:26:41 (6aeac3caa) MSP API: 1.43
 # config: manufacturer_id: HGLR, board_name: HGLRCF405AS, version: 3a35e73b, date: 2019-09-30T05:46:12Z
-
-# start the command batch
-batch start
-
-# reset configuration to default settings
-defaults nosave
-
-board_name HGLRCF405AS
-manufacturer_id HGLR
-mcu_id 003b001d424d500920373854
-signature 
-
-# name: CUDA KEER
-
-# resources
-resource PPM 1 NONE
-resource PWM 1 NONE
-resource SERIAL_TX 11 B14
-resource ESCSERIAL 1 NONE
 
 # feature
 feature -RX_PARALLEL_PWM
 feature -AIRMODE
 feature RX_SERIAL
-feature SOFTSERIAL
-feature TELEMETRY
-
-# beeper
-beeper -GYRO_CALIBRATED
-beeper -RX_LOST
-beeper -RX_LOST_LANDING
-beeper -DISARMING
-beeper -ARMING
-beeper -ARMING_GPS_FIX
-beeper -BAT_CRIT_LOW
-beeper -BAT_LOW
-beeper -GPS_STATUS
-beeper -RX_SET
-beeper -ACC_CALIBRATION
-beeper -ACC_CALIBRATION_FAIL
-beeper -READY_BEEP
-beeper -DISARM_REPEAT
-beeper -ARMED
-beeper -SYSTEM_INIT
-beeper -ON_USB
-beeper -BLACKBOX_ERASE
-beeper -CRASH_FLIP
-beeper -CAM_CONNECTION_OPEN
-beeper -CAM_CONNECTION_CLOSE
-beeper -RC_SMOOTHING_INIT_FAIL
 
 # beacon
 beacon RX_SET
@@ -74,7 +33,6 @@ map TAER1234
 # serial
 serial 0 64 115200 57600 0 115200
 serial 2 8192 115200 57600 0 115200
-serial 30 32 115200 57600 0 115200
 
 # aux
 aux 0 0 0 1700 2100 0 0
@@ -103,7 +61,6 @@ set dyn_notch_max_hz = 520
 set dyn_lpf_gyro_min_hz = 220
 set dyn_lpf_gyro_max_hz = 550
 set acc_hardware = NONE
-set acc_calibration = -90,70,-111,1
 set mag_hardware = NONE
 set baro_hardware = NONE
 set min_check = 1010
