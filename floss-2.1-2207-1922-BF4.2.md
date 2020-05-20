@@ -10,50 +10,10 @@ HQ 50x45x3v1s<br>
 ```
 # Betaflight / OMNIBUSF4V6 (OBV6) 4.2.0 May 17 2020 / 12:53:41 (c39a4384d) MSP API: 1.43
 
-# start the command batch
-batch start
-
-# reset configuration to default settings
-defaults nosave
-
-board_name OMNIBUSF4V6
-mcu_id 00480054424d501020323654
-signature 
-
-# name: CUDA KEER
-
-# resources
-resource SERIAL_TX 1 NONE
-resource SERIAL_TX 11 A09
-
 # feature
 feature -AIRMODE
 feature SOFTSERIAL
 feature TELEMETRY
-
-# beeper
-beeper -GYRO_CALIBRATED
-beeper -RX_LOST
-beeper -RX_LOST_LANDING
-beeper -DISARMING
-beeper -ARMING
-beeper -ARMING_GPS_FIX
-beeper -BAT_CRIT_LOW
-beeper -BAT_LOW
-beeper -GPS_STATUS
-beeper -RX_SET
-beeper -ACC_CALIBRATION
-beeper -ACC_CALIBRATION_FAIL
-beeper -READY_BEEP
-beeper -DISARM_REPEAT
-beeper -ARMED
-beeper -SYSTEM_INIT
-beeper -ON_USB
-beeper -BLACKBOX_ERASE
-beeper -CRASH_FLIP
-beeper -CAM_CONNECTION_OPEN
-beeper -CAM_CONNECTION_CLOSE
-beeper -RC_SMOOTHING_INIT_FAIL
 
 # beacon
 beacon RX_SET
@@ -93,7 +53,6 @@ set dyn_notch_min_hz = 120
 set dyn_notch_max_hz = 550
 set dyn_lpf_gyro_min_hz = 225
 set dyn_lpf_gyro_max_hz = 550
-set acc_calibration = -14,3,95,1
 set mag_hardware = NONE
 set baro_hardware = NONE
 set min_check = 1020
@@ -138,16 +97,8 @@ set osd_stat_max_curr = OFF
 set osd_stat_used_mah = OFF
 set osd_stat_bbox = OFF
 set osd_stat_bb_no = OFF
-set debug_mode = GYRO_SCALED
 set cpu_overclock = 192MHZ
 set scheduler_optimize_rate = ON
-set vtx_band = 4
-set vtx_channel = 2
-set vtx_power = 3
-set vtx_low_power_disarm = ON
-set vtx_freq = 5760
-set vcd_video_system = NTSC
-set name = CUDA KEER
 
 profile 0
 
@@ -208,23 +159,7 @@ set throttle_limit_percent = 92
 
 rateprofile 1
 
-# rateprofile 1
-set rateprofile_name = debug
-set roll_expo = 15
-set pitch_expo = 15
-set yaw_expo = 20
-set roll_srate = 75
-set pitch_srate = 75
-set yaw_srate = 75
-set tpa_rate = 70
-set tpa_breakpoint = 1400
-set throttle_limit_type = CLIP
-set throttle_limit_percent = 92
-
 rateprofile 2
-
-# rateprofile 2
-set tpa_rate = 0
 
 rateprofile 3
 
