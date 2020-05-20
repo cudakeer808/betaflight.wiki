@@ -7,6 +7,7 @@ HQ 50x45x3v1s<br>
 <br>![](https://user-images.githubusercontent.com/32611783/82408810-1e7ac680-9a08-11ea-9108-5171bdc630f0.JPG)<br>![](https://user-images.githubusercontent.com/32611783/82408954-63066200-9a08-11ea-9ed3-8ed782690734.jpg)<br>![](https://user-images.githubusercontent.com/32611783/82409012-85987b00-9a08-11ea-8c20-d57da3454f7e.JPG)
 
 ### diff all
+```
 # Betaflight / OMNIBUSF4V6 (OBV6) 4.2.0 May 17 2020 / 12:53:41 (c39a4384d) MSP API: 1.43
 
 # start the command batch
